@@ -1,0 +1,14 @@
+# Each file in _links/ is one short link. See README.md.
+collections:
+  links:
+    output: true
+    permalink: /:name
+
+defaults:
+  - scope:
+      type: links
+    values:
+      layout: redirect
+
+exclude:
+  - README.md
