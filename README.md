@@ -2,7 +2,7 @@
 
 Short links for Gopika for San Diego, served by GitHub Pages.
 
-Each file in `_links/` is one link. The file name is the path, so `_links/pledge.md` is `/pledge`. `_links/index.md` is the bare address.
+Each file in `_links/` is one link. The file name is the path, so `_links/pledge.md` is `/pledge`. `_links/index.md` is the bare address, which goes to gopikaforsd.com.
 
 ## Add a link
 

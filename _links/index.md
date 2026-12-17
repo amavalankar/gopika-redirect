@@ -1,5 +1,5 @@
 ---
 permalink: /
-to: https://linktr.ee/gopikaforsd
+to: https://gopikaforsd.com/
 title: Gopika for San Diego
 ---
